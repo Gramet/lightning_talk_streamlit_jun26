@@ -38,16 +38,13 @@ lightning_talk_streamlit/
 │   └── app/
 │       ├── main.py           # home page
 │       └── pages/            # 7 limitation demo pages
-├── app_new/                  # uv project, streamlit>=1.57
-│   └── app/
-│       ├── main.py           # ASGI entry — all 7 features wired here
-│       ├── home.py           # Streamlit home page
-│       ├── model_state.py    # shared state (model loaded via lifespan)
-│       └── pages/            # 7 capability demo pages
-└── docs/
-    └── superpowers/
-        ├── specs/            # design spec
-        └── plans/            # implementation plan
+└── app_new/                  # uv project, streamlit>=1.57
+    └── app/
+        ├── main.py           # ASGI entry — all 7 features wired here
+        ├── home.py           # Streamlit home page
+        ├── model_state.py    # shared state (model loaded via lifespan)
+        └── pages/            # 7 capability demo pages
+
 ```
 
 ## app_new custom routes
